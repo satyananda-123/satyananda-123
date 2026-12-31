@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 225" width="900" height="225" role="img" aria-label="GitHub Stats and Language Breakdown for satyananda-123">
+  <defs>
+    <linearGradient id="dashBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1324"/>
+      <stop offset="100%" stop-color="#131a30"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .heading { font-size: 13px; font-weight: 700; letter-spacing: 0.7px; }
+      .bigNum { font-size: 32px; font-weight: 800; fill: #f8fafc; }
+      .metricLabel { font-size: 11.5px; font-weight: 500; fill: #94a3b8; }
+      .langName { font-size: 12.5px; font-weight: 600; fill: #e2e8f0; }
+      .langPct { font-size: 12px; font-weight: 600; fill: #94a3b8; }
+      .foot { font-size: 10px; fill: #64748b; }
+    </style>
+  </defs>
+
+  <!-- Left Card: GitHub Snapshot -->
+  <rect x="2" y="2" width="436" height="221" rx="18" fill="url(#dashBg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="2" y="2" width="436" height="3" rx="1.5" fill="url(#accentGrad)"/>
+
+  <text x="26" y="34" class="sans heading" fill="#38bdf8">GITHUB SNAPSHOT</text>
+  <text x="412" y="34" text-anchor="end" class="mono foot">@satyananda-123</text>
+
+  <!-- 2x2 Stat Grid -->
+  <g transform="translate(26, 52)">
+    <rect x="0" y="0" width="186" height="66" rx="12" fill="#0f172a" stroke="#1e293b"/>
+    <text x="16" y="37" class="sans bigNum">12</text>
+    <text x="16" y="54" class="sans metricLabel">Public Repositories</text>
+    <rect x="148" y="16" width="22" height="4" rx="2" fill="#38bdf8"/>
+
+    <rect x="200" y="0" width="186" height="66" rx="12" fill="#0f172a" stroke="#1e293b"/>
+    <text x="216" y="37" class="sans bigNum">6</text>
+    <text x="216" y="54" class="sans metricLabel">Total Stars Earned</text>
+    <rect x="348" y="16" width="22" height="4" rx="2" fill="#fbbf24"/>
+
+    <rect x="0" y="78" width="186" height="66" rx="12" fill="#0f172a" stroke="#1e293b"/>
+    <text x="16" y="115" class="sans bigNum">4</text>
+    <text x="16" y="132" class="sans metricLabel">Core Languages</text>
+    <rect x="148" y="94" width="22" height="4" rx="2" fill="#818cf8"/>
+
+    <rect x="200" y="78" width="186" height="66" rx="12" fill="#0f172a" stroke="#1e293b"/>
+    <text x="216" y="115" class="sans bigNum">2025</text>
+    <text x="216" y="132" class="sans metricLabel">Building Since</text>
+    <rect x="348" y="94" width="22" height="4" rx="2" fill="#34d399"/>
+  </g>
+
+  <text x="26" y="210" class="mono foot">100% self-hosted stats • Zero downtime</text>
+
+  <!-- Right Card: Top Languages -->
+  <rect x="462" y="2" width="436" height="221" rx="18" fill="url(#dashBg)" stroke="#1e293b" stroke-width="1.5"/>
+  <rect x="462" y="2" width="436" height="3" rx="1.5" fill="url(#accentGrad)"/>
+
+  <text x="486" y="34" class="sans heading" fill="#c084fc">MOST USED LANGUAGES</text>
+  <text x="872" y="34" text-anchor="end" class="mono foot">117.8 KB code</text>
+
+  <!-- Stacked summary bar (width 386px) -->
+  <clipPath id="stackClip">
+    <rect x="486" y="50" width="386" height="12" rx="6"/>
+  </clipPath>
+  <g clip-path="url(#stackClip)">
+    <!-- 29.2% = 112.7px | 25.2% = 97.3px | 24.8% = 95.7px | 20.8% = 80.3px -->
+    <rect x="486" y="50" width="113" height="12" fill="#facc15"/>
+    <rect x="599" y="50" width="97" height="12" fill="#e34f26"/>
+    <rect x="696" y="50" width="96" height="12" fill="#ed8b00"/>
+    <rect x="792" y="50" width="80" height="12" fill="#38bdf8"/>
+  </g>
+
+  <!-- Individual language rows -->
+  <!-- JavaScript 29.2% -->
+  <g transform="translate(486, 80)">
+    <circle cx="6" cy="6" r="4.5" fill="#facc15"/>
+    <text x="18" y="10" class="sans langName">JavaScript</text>
+    <text x="386" y="10" text-anchor="end" class="mono langPct">29.2%</text>
+    <rect x="0" y="16" width="386" height="6" rx="3" fill="#1e293b"/>
+    <rect x="0" y="16" width="113" height="6" rx="3" fill="#facc15"/>
+  </g>
+
+  <!-- HTML 25.2% -->
+  <g transform="translate(486, 110)">
+    <circle cx="6" cy="6" r="4.5" fill="#e34f26"/>
+    <text x="18" y="10" class="sans langName">HTML</text>
+    <text x="386" y="10" text-anchor="end" class="mono langPct">25.2%</text>
+    <rect x="0" y="16" width="386" height="6" rx="3" fill="#1e293b"/>
+    <rect x="0" y="16" width="97" height="6" rx="3" fill="#e34f26"/>
+  </g>
+
+  <!-- Java 24.8% -->
+  <g transform="translate(486, 140)">
+    <circle cx="6" cy="6" r="4.5" fill="#ed8b00"/>
+    <text x="18" y="10" class="sans langName">Java</text>
+    <text x="386" y="10" text-anchor="end" class="mono langPct">24.8%</text>
+    <rect x="0" y="16" width="386" height="6" rx="3" fill="#1e293b"/>
+    <rect x="0" y="16" width="96" height="6" rx="3" fill="#ed8b00"/>
+  </g>
+
+  <!-- CSS 20.8% -->
+  <g transform="translate(486, 170)">
+    <circle cx="6" cy="6" r="4.5" fill="#38bdf8"/>
+    <text x="18" y="10" class="sans langName">CSS</text>
+    <text x="386" y="10" text-anchor="end" class="mono langPct">20.8%</text>
+    <rect x="0" y="16" width="386" height="6" rx="3" fill="#1e293b"/>
+    <rect x="0" y="16" width="80" height="6" rx="3" fill="#38bdf8"/>
+  </g>
+
+  <text x="486" y="210" class="mono foot">Aggregated across public repositories (Dec 2026)</text>
+</svg>
