@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 280" width="900" height="280" role="img" aria-label="Satyananda Sahoo — Full-Stack Java and Web Developer">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="50%" stop-color="#111830"/>
+      <stop offset="100%" stop-color="#1b153b"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#818cf8"/>
+      <stop offset="100%" stop-color="#c084fc"/>
+    </linearGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.6"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.6"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb3" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94a3b8" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="2" y="2" width="896" height="276" rx="20"/>
+    </clipPath>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', Consolas, 'Courier New', monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .name { font-size: 46px; font-weight: 800; letter-spacing: -0.5px; fill: url(#titleGrad); }
+      .greeting { font-size: 13px; font-weight: 600; letter-spacing: 2.2px; fill: #38bdf8; }
+      .pill-text { font-size: 11.5px; font-weight: 600; fill: #cbd5e1; }
+      .sub { font-size: 18px; font-weight: 500; fill: #e2e8f0; opacity: 0; }
+      .sub1 { animation: cycle 12s infinite 0s; }
+      .sub2 { animation: cycle 12s infinite 4s; }
+      .sub3 { animation: cycle 12s infinite 8s; }
+      .orb-float-1 { animation: drift1 9s ease-in-out infinite; }
+      .orb-float-2 { animation: drift2 11s ease-in-out infinite; }
+      .blink { animation: blink 1.1s step-end infinite; }
+      .pulse { animation: pulse 2.4s ease-in-out infinite; }
+      @keyframes cycle {
+        0% { opacity: 0; transform: translateY(8px); }
+        5% { opacity: 1; transform: translateY(0px); }
+        28% { opacity: 1; transform: translateY(0px); }
+        33.3% { opacity: 0; transform: translateY(-6px); }
+        100% { opacity: 0; transform: translateY(-6px); }
+      }
+      @keyframes drift1 {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(26px, 14px); }
+      }
+      @keyframes drift2 {
+        0%, 100% { transform: translate(0px, 0px); }
+        50% { transform: translate(-24px, -16px); }
+      }
+      @keyframes blink {
+        0%, 50% { opacity: 1; }
+        51%, 100% { opacity: 0; }
+      }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.45; }
+      }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <!-- Base gradient + grid -->
+    <rect x="0" y="0" width="900" height="280" fill="url(#bg)"/>
+    <rect x="0" y="0" width="900" height="280" fill="url(#grid)"/>
+
+    <!-- Ambient glowing orbs -->
+    <circle class="orb-float-1" cx="170" cy="60" r="190" fill="url(#orb1)"/>
+    <circle class="orb-float-2" cx="760" cy="220" r="210" fill="url(#orb2)"/>
+    <circle cx="450" cy="140" r="160" fill="url(#orb3)"/>
+
+    <!-- Decorative subtle stars -->
+    <circle cx="92" cy="92" r="1.5" fill="#e2e8f0" opacity="0.5"/>
+    <circle cx="812" cy="78" r="1.8" fill="#38bdf8" opacity="0.65"/>
+    <circle cx="728" cy="48" r="1.2" fill="#c084fc" opacity="0.55"/>
+    <circle cx="152" cy="212" r="1.3" fill="#818cf8" opacity="0.6"/>
+    <circle cx="640" cy="240" r="1.5" fill="#38bdf8" opacity="0.45"/>
+    <circle cx="295" cy="40" r="1.2" fill="#e2e8f0" opacity="0.4"/>
+
+    <!-- Subtle code watermarks -->
+    <text x="42" y="168" class="mono" font-size="92" font-weight="700" fill="#38bdf8" opacity="0.06">&lt;/&gt;</text>
+    <text x="742" y="122" class="mono" font-size="84" font-weight="700" fill="#c084fc" opacity="0.06">{ }</text>
+
+    <!-- Top macOS-style minimal bar -->
+    <circle cx="34" cy="30" r="5" fill="#fb7185" opacity="0.85"/>
+    <circle cx="52" cy="30" r="5" fill="#fbbf24" opacity="0.85"/>
+    <circle cx="70" cy="30" r="5" fill="#34d399" opacity="0.85"/>
+    <text x="90" y="34" class="mono" font-size="11.5" fill="#64748b">~/satyananda-123/profile.md</text>
+
+    <!-- Live status badge -->
+    <rect x="688" y="18" width="182" height="24" rx="12" fill="#0f172a" fill-opacity="0.7" stroke="#334155" stroke-width="1"/>
+    <circle class="pulse" cx="704" cy="30" r="3.5" fill="#34d399"/>
+    <text x="716" y="34" class="mono" font-size="10.5" fill="#94a3b8">Open to collaborate</text>
+
+    <!-- Greeting pill -->
+    <rect x="330" y="56" width="240" height="26" rx="13" fill="#38bdf8" fill-opacity="0.1" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+    <text x="450" y="73" text-anchor="middle" class="mono greeting">HELLO WORLD, I'M</text>
+
+    <!-- Main Name -->
+    <text x="450" y="132" text-anchor="middle" class="sans name">Satyananda Sahoo</text>
+
+    <!-- Animated cycling subtitle -->
+    <text x="450" y="170" text-anchor="middle" class="mono sub sub1">Java &amp; Spring Boot Full-Stack Developer<tspan class="blink" fill="#38bdf8">_</tspan></text>
+    <text x="450" y="170" text-anchor="middle" class="mono sub sub2">Building Secure APIs &amp; Responsive Web UIs<tspan class="blink" fill="#818cf8">_</tspan></text>
+    <text x="450" y="170" text-anchor="middle" class="mono sub sub3">Turning Ideas into Clean, Working Software<tspan class="blink" fill="#c084fc">_</tspan></text>
+
+    <!-- Accent divider line -->
+    <rect x="350" y="192" width="200" height="2" rx="1" fill="url(#titleGrad)" opacity="0.75"/>
+
+    <!-- Bottom floating role pills -->
+    <g transform="translate(0, 214)">
+      <rect x="195" y="0" width="114" height="28" rx="14" fill="#1e293b" fill-opacity="0.8" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="252" y="18" text-anchor="middle" class="sans pill-text">☕  Java &amp; OOP</text>
+
+      <rect x="323" y="0" width="124" height="28" rx="14" fill="#1e293b" fill-opacity="0.8" stroke="#4ade80" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="385" y="18" text-anchor="middle" class="sans pill-text">🍃  Spring Boot</text>
+
+      <rect x="461" y="0" width="108" height="28" rx="14" fill="#1e293b" fill-opacity="0.8" stroke="#fbbf24" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="515" y="18" text-anchor="middle" class="sans pill-text">⚡  JavaScript</text>
+
+      <rect x="583" y="0" width="122" height="28" rx="14" fill="#1e293b" fill-opacity="0.8" stroke="#c084fc" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="644" y="18" text-anchor="middle" class="sans pill-text">🐬  MySQL &amp; JPA</text>
+    </g>
+
+    <!-- Subtle bottom accent wave -->
+    <path d="M0,264 Q225,248 450,264 T900,264 L900,280 L0,280 Z" fill="#38bdf8" fill-opacity="0.08"/>
+  </g>
+
+  <!-- Outer border -->
+  <rect x="2" y="2" width="896" height="276" rx="20" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
+</svg>
