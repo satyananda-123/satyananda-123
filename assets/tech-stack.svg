@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 245" width="900" height="245" role="img" aria-label="Tech Stack — Backend, Frontend, and Data Tools">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1324"/>
+      <stop offset="100%" stop-color="#131a30"/>
+    </linearGradient>
+    <linearGradient id="headGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+      .colTitle { font-size: 13px; font-weight: 700; letter-spacing: 0.6px; }
+      .chipText { font-size: 12px; font-weight: 600; fill: #e2e8f0; }
+      .chipSub { font-size: 11px; fill: #94a3b8; }
+    </style>
+  </defs>
+
+  <!-- Outer container -->
+  <rect x="2" y="2" width="896" height="241" rx="18" fill="url(#cardBg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Column 1: Backend & Security -->
+  <g transform="translate(22, 22)">
+    <rect x="0" y="0" width="272" height="201" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+    <rect x="0" y="0" width="272" height="3" rx="1.5" fill="#38bdf8"/>
+    <text x="18" y="30" class="sans colTitle" fill="#38bdf8">BACKEND &amp; SECURITY</text>
+    <text x="18" y="47" class="mono chipSub">APIs, auth &amp; core OOP</text>
+
+    <!-- Row 1 -->
+    <rect x="18" y="64" width="112" height="32" rx="8" fill="#1e293b" stroke="#ed8b00" stroke-opacity="0.45"/>
+    <circle cx="33" cy="80" r="4" fill="#ed8b00"/>
+    <text x="44" y="84" class="sans chipText">Java 17/21</text>
+
+    <rect x="140" y="64" width="114" height="32" rx="8" fill="#1e293b" stroke="#6db33f" stroke-opacity="0.45"/>
+    <circle cx="155" cy="80" r="4" fill="#6db33f"/>
+    <text x="166" y="84" class="sans chipText">Spring Boot</text>
+
+    <!-- Row 2 -->
+    <rect x="18" y="106" width="128" height="32" rx="8" fill="#1e293b" stroke="#34d399" stroke-opacity="0.45"/>
+    <circle cx="33" cy="122" r="4" fill="#34d399"/>
+    <text x="44" y="126" class="sans chipText">Spring Security</text>
+
+    <rect x="156" y="106" width="98" height="32" rx="8" fill="#1e293b" stroke="#f472b6" stroke-opacity="0.45"/>
+    <circle cx="171" cy="122" r="4" fill="#f472b6"/>
+    <text x="182" y="126" class="sans chipText">JWT Auth</text>
+
+    <!-- Row 3 -->
+    <rect x="18" y="148" width="112" height="32" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <circle cx="33" cy="164" r="4" fill="#38bdf8"/>
+    <text x="44" y="168" class="sans chipText">REST APIs</text>
+
+    <rect x="140" y="148" width="114" height="32" rx="8" fill="#1e293b" stroke="#fb923c" stroke-opacity="0.45"/>
+    <circle cx="155" cy="164" r="4" fill="#fb923c"/>
+    <text x="166" y="168" class="sans chipText">Apache Maven</text>
+  </g>
+
+  <!-- Column 2: Frontend & UI -->
+  <g transform="translate(314, 22)">
+    <rect x="0" y="0" width="272" height="201" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+    <rect x="0" y="0" width="272" height="3" rx="1.5" fill="#818cf8"/>
+    <text x="18" y="30" class="sans colTitle" fill="#818cf8">FRONTEND &amp; UI</text>
+    <text x="18" y="47" class="mono chipSub">Responsive, interactive web</text>
+
+    <!-- Row 1 -->
+    <rect x="18" y="64" width="110" height="32" rx="8" fill="#1e293b" stroke="#e34f26" stroke-opacity="0.5"/>
+    <circle cx="33" cy="80" r="4" fill="#e34f26"/>
+    <text x="44" y="84" class="sans chipText">HTML5</text>
+
+    <rect x="138" y="64" width="116" height="32" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <circle cx="153" cy="80" r="4" fill="#38bdf8"/>
+    <text x="164" y="84" class="sans chipText">CSS3 &amp; Grid</text>
+
+    <!-- Row 2 -->
+    <rect x="18" y="106" width="116" height="32" rx="8" fill="#1e293b" stroke="#facc15" stroke-opacity="0.5"/>
+    <circle cx="33" cy="122" r="4" fill="#facc15"/>
+    <text x="44" y="126" class="sans chipText">JavaScript</text>
+
+    <rect x="144" y="106" width="110" height="32" rx="8" fill="#1e293b" stroke="#4ade80" stroke-opacity="0.45"/>
+    <circle cx="159" cy="122" r="4" fill="#4ade80"/>
+    <text x="170" y="126" class="sans chipText">Thymeleaf</text>
+
+    <!-- Row 3 -->
+    <rect x="18" y="148" width="126" height="32" rx="8" fill="#1e293b" stroke="#a78bfa" stroke-opacity="0.45"/>
+    <circle cx="33" cy="164" r="4" fill="#a78bfa"/>
+    <text x="44" y="168" class="sans chipText">Glassmorphism</text>
+
+    <rect x="154" y="148" width="100" height="32" rx="8" fill="#1e293b" stroke="#22d3ee" stroke-opacity="0.45"/>
+    <circle cx="169" cy="164" r="4" fill="#22d3ee"/>
+    <text x="180" y="168" class="sans chipText">DOM API</text>
+  </g>
+
+  <!-- Column 3: Data & Workflow -->
+  <g transform="translate(606, 22)">
+    <rect x="0" y="0" width="272" height="201" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+    <rect x="0" y="0" width="272" height="3" rx="1.5" fill="#c084fc"/>
+    <text x="18" y="30" class="sans colTitle" fill="#c084fc">DATABASE &amp; TOOLS</text>
+    <text x="18" y="47" class="mono chipSub">Persistence &amp; version control</text>
+
+    <!-- Row 1 -->
+    <rect x="18" y="64" width="110" height="32" rx="8" fill="#1e293b" stroke="#4479a1" stroke-opacity="0.6"/>
+    <circle cx="33" cy="80" r="4" fill="#4479a1"/>
+    <text x="44" y="84" class="sans chipText">MySQL 8</text>
+
+    <rect x="138" y="64" width="116" height="32" rx="8" fill="#1e293b" stroke="#6db33f" stroke-opacity="0.45"/>
+    <circle cx="153" cy="80" r="4" fill="#6db33f"/>
+    <text x="164" y="84" class="sans chipText">Spring JPA</text>
+
+    <!-- Row 2 -->
+    <rect x="18" y="106" width="112" height="32" rx="8" fill="#1e293b" stroke="#b9a870" stroke-opacity="0.5"/>
+    <circle cx="33" cy="122" r="4" fill="#b9a870"/>
+    <text x="44" y="126" class="sans chipText">Hibernate</text>
+
+    <rect x="140" y="106" width="114" height="32" rx="8" fill="#1e293b" stroke="#f05032" stroke-opacity="0.5"/>
+    <circle cx="155" cy="122" r="4" fill="#f05032"/>
+    <text x="166" y="126" class="sans chipText">Git &amp; GitHub</text>
+
+    <!-- Row 3 -->
+    <rect x="18" y="148" width="110" height="32" rx="8" fill="#1e293b" stroke="#818cf8" stroke-opacity="0.5"/>
+    <circle cx="33" cy="164" r="4" fill="#818cf8"/>
+    <text x="44" y="168" class="sans chipText">OOP Design</text>
+
+    <rect x="138" y="148" width="116" height="32" rx="8" fill="#1e293b" stroke="#38bdf8" stroke-opacity="0.45"/>
+    <circle cx="153" cy="164" r="4" fill="#38bdf8"/>
+    <text x="164" y="168" class="sans chipText">VS Code / IDE</text>
+  </g>
+</svg>
