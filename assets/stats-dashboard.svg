@@ -30,7 +30,7 @@
   <!-- 2x2 Stat Grid -->
   <g transform="translate(26, 52)">
     <rect x="0" y="0" width="186" height="66" rx="12" fill="#0f172a" stroke="#1e293b"/>
-    <text x="16" y="37" class="sans bigNum">12</text>
+    <text x="16" y="37" class="sans bigNum">13</text>
     <text x="16" y="54" class="sans metricLabel">Public Repositories</text>
     <rect x="148" y="16" width="22" height="4" rx="2" fill="#38bdf8"/>
 
@@ -57,55 +57,55 @@
   <rect x="462" y="2" width="436" height="3" rx="1.5" fill="url(#accentGrad)"/>
 
   <text x="486" y="34" class="sans heading" fill="#c084fc">MOST USED LANGUAGES</text>
-  <text x="872" y="34" text-anchor="end" class="mono foot">117.8 KB code</text>
+  <text x="872" y="34" text-anchor="end" class="mono foot">319.1 KB code</text>
 
   <!-- Stacked summary bar (width 386px) -->
   <clipPath id="stackClip">
     <rect x="486" y="50" width="386" height="12" rx="6"/>
   </clipPath>
   <g clip-path="url(#stackClip)">
-    <!-- 29.2% = 112.7px | 25.2% = 97.3px | 24.8% = 95.7px | 20.8% = 80.3px -->
-    <rect x="486" y="50" width="113" height="12" fill="#facc15"/>
-    <rect x="599" y="50" width="97" height="12" fill="#e34f26"/>
-    <rect x="696" y="50" width="96" height="12" fill="#ed8b00"/>
-    <rect x="792" y="50" width="80" height="12" fill="#38bdf8"/>
+    <!-- 42.8% = 165px | 36.0% = 139px | 11.8% = 46px | 9.4% = 36px -->
+    <rect x="486" y="50" width="165" height="12" fill="#ed8b00"/>
+    <rect x="651" y="50" width="139" height="12" fill="#e34f26"/>
+    <rect x="790" y="50" width="46" height="12" fill="#facc15"/>
+    <rect x="836" y="50" width="36" height="12" fill="#38bdf8"/>
   </g>
 
   <!-- Individual language rows -->
-  <!-- JavaScript 29.2% -->
+  <!-- Java 42.8% -->
   <g transform="translate(486, 80)">
-    <circle cx="6" cy="6" r="4.5" fill="#facc15"/>
-    <text x="18" y="10" class="sans langName">JavaScript</text>
-    <text x="386" y="10" text-anchor="end" class="mono langPct">29.2%</text>
+    <circle cx="6" cy="6" r="4.5" fill="#ed8b00"/>
+    <text x="18" y="10" class="sans langName">Java</text>
+    <text x="386" y="10" text-anchor="end" class="mono langPct">42.8%</text>
     <rect x="0" y="16" width="386" height="6" rx="3" fill="#1e293b"/>
-    <rect x="0" y="16" width="113" height="6" rx="3" fill="#facc15"/>
+    <rect x="0" y="16" width="165" height="6" rx="3" fill="#ed8b00"/>
   </g>
 
-  <!-- HTML 25.2% -->
+  <!-- HTML 36.0% -->
   <g transform="translate(486, 110)">
     <circle cx="6" cy="6" r="4.5" fill="#e34f26"/>
     <text x="18" y="10" class="sans langName">HTML</text>
-    <text x="386" y="10" text-anchor="end" class="mono langPct">25.2%</text>
+    <text x="386" y="10" text-anchor="end" class="mono langPct">36.0%</text>
     <rect x="0" y="16" width="386" height="6" rx="3" fill="#1e293b"/>
-    <rect x="0" y="16" width="97" height="6" rx="3" fill="#e34f26"/>
+    <rect x="0" y="16" width="139" height="6" rx="3" fill="#e34f26"/>
   </g>
 
-  <!-- Java 24.8% -->
+  <!-- JavaScript 11.8% -->
   <g transform="translate(486, 140)">
-    <circle cx="6" cy="6" r="4.5" fill="#ed8b00"/>
-    <text x="18" y="10" class="sans langName">Java</text>
-    <text x="386" y="10" text-anchor="end" class="mono langPct">24.8%</text>
+    <circle cx="6" cy="6" r="4.5" fill="#facc15"/>
+    <text x="18" y="10" class="sans langName">JavaScript</text>
+    <text x="386" y="10" text-anchor="end" class="mono langPct">11.8%</text>
     <rect x="0" y="16" width="386" height="6" rx="3" fill="#1e293b"/>
-    <rect x="0" y="16" width="96" height="6" rx="3" fill="#ed8b00"/>
+    <rect x="0" y="16" width="46" height="6" rx="3" fill="#facc15"/>
   </g>
 
-  <!-- CSS 20.8% -->
+  <!-- CSS 9.4% -->
   <g transform="translate(486, 170)">
     <circle cx="6" cy="6" r="4.5" fill="#38bdf8"/>
     <text x="18" y="10" class="sans langName">CSS</text>
-    <text x="386" y="10" text-anchor="end" class="mono langPct">20.8%</text>
+    <text x="386" y="10" text-anchor="end" class="mono langPct">9.4%</text>
     <rect x="0" y="16" width="386" height="6" rx="3" fill="#1e293b"/>
-    <rect x="0" y="16" width="80" height="6" rx="3" fill="#38bdf8"/>
+    <rect x="0" y="16" width="36" height="6" rx="3" fill="#38bdf8"/>
   </g>
 
   <text x="486" y="210" class="mono foot">Aggregated across public repositories (Dec 2026)</text>
