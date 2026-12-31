@@ -43,7 +43,7 @@ I enjoy turning practical ideas into **clean, secure, and user-friendly software
 | Project | What It Does | Stack |
 | :--- | :--- | :--- |
 | **[🎟️ Ticket Booking System for Events](https://github.com/satyananda-123/Ticket-booking-system-for-events)** | Full-stack event booking app with **BCrypt + stateless JWT auth**, live ticket totals, simulated Card/UPI checkout, booking history, and a dark glassmorphic UI. | `Java 17` `Spring Boot` `JWT` `MySQL` `JS` |
-| **[🎓 Campusease — Simplified Campus Workflow](https://github.com/satyananda-123/Campusease-Simplified-Campus-Workflow)** | Centralized campus management platform concept & roadmap designed to automate student records, attendance, events, and daily academic workflows. | `Architecture` `Workflows` `EdTech` |
+| **[🎓 CampusEase — Simplified Campus Workflow](https://github.com/satyananda-123/Campusease-Simplified-Campus-Workflow)** | Full-stack Spring Boot campus workflow platform with **8-role RBAC**, **SHA-256 signed audit logs**, conflict-aware facility booking, IT helpdesk, maintenance cost history & executive analytics. | `Java 17` `Spring Boot` `MySQL` `H2` `Thymeleaf` |
 | **[📈 Stock Trading Platform](https://github.com/satyananda-123/Stock-Trading-Platform)** | Console-based Java trading simulator for exploring market quotes, buying/selling shares, tracking portfolio holdings, and saving transaction history. | `Java` `OOP` `File I/O` |
 | **[🏨 Hotel Reservation System](https://github.com/satyananda-123/Hotel-Reservation-System)** | Java OOP application for browsing rooms, booking stays with payment confirmation, cancelling reservations, and persisting records to disk. | `Java` `OOP` `Persistence` |
 | **[💼 Personal Portfolio Website](https://github.com/satyananda-123/portofolio)** | Clean, responsive developer portfolio template featuring smooth scrolling, gradient skill cards, project showcases, and academic records. | `HTML5` `CSS3` `JavaScript` |
@@ -84,7 +84,7 @@ I enjoy turning practical ideas into **clean, secure, and user-friendly software
 ### 🎯 Currently Focusing On
 
 - 🌱 Building full-stack **Spring Boot + Spring Security (JWT) + MySQL** web platforms with clean architecture
-- 🎓 Evolving **[Campusease](https://github.com/satyananda-123/Campusease-Simplified-Campus-Workflow)** from concept into modular role-based software
+- 🎓 Expanding **[CampusEase](https://github.com/satyananda-123/Campusease-Simplified-Campus-Workflow)** — role-based campus workflow automation with audit trails & analytics
 - ✨ Crafting polished, responsive frontends with modern CSS layouts and smooth micro-interactions
 - 🤝 Open to collaborating on **Java, Spring Boot, and Web Development** projects
 
