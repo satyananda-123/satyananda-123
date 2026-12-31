@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 100" width="900" height="100" role="img" aria-label="Footer wave banner">
+  <defs>
+    <linearGradient id="fGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="fGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="50%" stop-color="#171a3a"/>
+      <stop offset="100%" stop-color="#0b1020"/>
+    </linearGradient>
+    <clipPath id="fClip">
+      <rect x="0" y="0" width="900" height="100" rx="16"/>
+    </clipPath>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace; }
+    </style>
+  </defs>
+  <g clip-path="url(#fClip)">
+    <path d="M0,28 C200,6 340,56 540,30 C720,8 820,42 900,22 L900,100 L0,100 Z" fill="url(#fGrad1)"/>
+    <path d="M0,38 C180,62 360,18 560,44 C720,64 820,30 900,40 L900,100 L0,100 Z" fill="url(#fGrad2)"/>
+    <text x="450" y="68" text-anchor="middle" class="sans" font-size="14" font-weight="600" fill="#e2e8f0">Thanks for visiting my profile — let's build something great together.</text>
+    <text x="450" y="87" text-anchor="middle" class="mono" font-size="11" fill="#94a3b8">⭐ Star a repo if you find it helpful  •  github.com/satyananda-123</text>
+  </g>
+</svg>
